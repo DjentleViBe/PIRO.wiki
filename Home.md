@@ -3,11 +3,11 @@
 </p>
 <p align="center" style="font-size: 18px;">G<b>P</b>U / C<b>P</b>U dr<b>I</b>ven nume<b>R</b>ical s<b>O</b>lver</p>
 
-1. [What is PIRO?](#What-is-PIRO?)
-2. [What is PIRO for?](#What-is-PIRO-for?)
-3. [What problem does PIRO solve?](#What-problem-does-PIRO-solve?)
-4. [What design principles underlie PIRO?](#What-design-principles-underlie-PIRO?)
-5. [How does PIRO accomplish its goals?](#How-does-PIRO-accomplish-its-goals?)
+1. [What is PIRO?](#what-is-piro)
+2. [What is PIRO for?](#what-is-piro-for)
+3. [What problem does PIRO solve?](#what-problem-does-piro-solve)
+4. [What design principles underlie PIRO?](#what-design-principles-underlie-piro)
+5. [How does PIRO accomplish its goals?](#how-does-piro-accomplish-its-goals)
 
 # **What is PIRO?**
 
