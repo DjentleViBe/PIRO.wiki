@@ -1,4 +1,11 @@
+## Devices program
+From the project root directory, execute the command
+```bash
+./bin/<program name>
+```
+The device list is printed to ```./logs/devices.txt```. This can be used to set the correct parameters in ```setup.ini```
 
+## Simulation program
 From the project root directory, execute the command:
 ```bash
 ./runall.sh -f <setup.ini> 0
