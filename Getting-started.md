@@ -11,3 +11,15 @@ git clone https://github.com/DjentleViBe/PIRO.git
 3. Download the ```.zip``` file for your Operating System from the latest [release](https://github.com/DjentleViBe/PIRO/releases/new).
 
 4. Extract and copy the ```bin``` folder to the project root directory.
+
+5. From the project root directory, execute the command:
+```bash
+./bin/<program name>
+```
+| program name              | Operating Sytem |
+| --- | --- |
+|```Piro_devices_MACOS```   | MacOS (x64) |
+|```Piro_devices_WIN.exe``` | Windows(x64)|
+|```Piro_devices_LIN```     | Linux (x64) |
+
+Device details are printed to the console.
