@@ -35,19 +35,19 @@ OpenCL support is built into macOS by Apple; no separate installation is usually
 
 ## Building
 ### Operating System
-   - Linux : Arch Linux 2025.05.01, kernel 6.14.4
-   - Windows : Windows 10+
-   - macOS : Sequoia 15.5 x64
+   - **Linux** : Arch Linux 2025.05.01, kernel 6.14.4
+   - **Windows** : Windows 10+
+   - **macOS** : Sequoia 15.5 x64
 ### Framework and libraries
-   - Linux : [opencl-nvidia 570.144-3](https://wiki.archlinux.org/title/GPGPU)
-   - Windows : gitbash, [cygwin](https://www.cygwin.com)
-   - macOS : Corefoundation, Accelerate, OpenCL
+   - **Linux** : [opencl-nvidia 570.144-3](https://wiki.archlinux.org/title/GPGPU)
+   - **Windows** : gitbash, [cygwin](https://www.cygwin.com)
+   - **macOS** : Corefoundation, Accelerate, OpenCL
 ### Compiler
-   - Linux : [g++ (GCC) 15.1.1 20250425](https://wiki.archlinux.org/title/GNU_Compiler_Collection)
-   - Windows : [g++ (GCC) 11.4.0](https://cygwin.com/packages/summary/gcc-g++.html)
-   - macOS : Apple clang version 17.0.0 ```xcode-select --install```
+   - **Linux** : [g++ (GCC) 15.1.1 20250425](https://wiki.archlinux.org/title/GNU_Compiler_Collection)
+   - **Windows** : [g++ (GCC) 11.4.0](https://cygwin.com/packages/summary/gcc-g++.html)
+   - **macOS** : Apple clang version 17.0.0 ```xcode-select --install```
 ### Build Tools
-   - Linux : [GNU Make 4.4.1](https://archlinux.org/packages/core/x86_64/make/)
-   - Windows : [GNU Make 4.4.1](https://cygwin.com/packages/summary/make.html)
-   - macOS : GNUmake 3.81
+   - **Linux** : [GNU Make 4.4.1](https://archlinux.org/packages/core/x86_64/make/)
+   - **Windows** : [GNU Make 4.4.1](https://cygwin.com/packages/summary/make.html)
+   - **macOS** : GNUmake 3.81
 
