@@ -3,7 +3,7 @@ From the project root directory, execute the command
 ```bash
 ./bin/<program name>
 ```
-The device list is printed to ```./logs/devices.txt```. This can be used to set the ``ìd`` and ```platformid``` inside ```setup.ini```
+The device list is printed to the console, The corresponding platform number and device number are to be entered in the ```setup.ini``` where the simulation is intended to be run.
 
 ## Simulation program
 From the project root directory, execute the command:
