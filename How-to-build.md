@@ -1,3 +1,6 @@
+## Devices program
+Run the command ```./makeall.sh```. The executable file is created in the ```./bin``` folder.
+
 ## Simulation program
 Run the command ```./makeall.sh```. The executable file is created in the ```./bin``` folder.
 
