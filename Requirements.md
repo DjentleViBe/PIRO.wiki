@@ -1,19 +1,18 @@
 # Requirements
-## Running
 ### Hardware
 * CPU or GPU with OpenCL support.
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
-### Software 
-#### Operating System:
+## Running
+### Operating System
 * Linux
 * Windows 10+
 * macOS 10.14+ (with OpenCL support)
-#### git
-* On Linux: ```sudo pacman -S git```(Arch Linux)
+### git
+* On Linux(Arch): ```sudo pacman -S git```
 * On Windows: [Git for Windows](https://git-scm.com/download/win)
 * On macOS: Install via Homebrew: ```brew install git```
-#### OpenCL drivers
+### OpenCL drivers
 - **Linux(Arch) :** Install the following packages based on hardware:
 
     - *Intel CPUs/GPUs:* ```intel-opencl-intel-runtime```
@@ -28,14 +27,14 @@ Download and install the latest OpenCL runtime:
     - NVIDIA and AMD drivers include OpenCL support as part of their driver packages. No additional installation is required.
 * **macOS**
 OpenCL support is built into macOS by Apple; no separate installation is usually required. For the latest versions, verify via system updates or use third-party [tools](https://formulae.brew.sh/formula/clinfo) if needed.
-#### Visualisation Tool:
+### Visualisation Tool:
 * [ParaView](https://www.paraview.org/) or any VTK-compatible viewer
 
 
 ***
 
 ## Building
-### OS
+### Operating System
    - Linux : Arch Linux 2025.05.01, kernel 6.14.4
    - Windows : Windows 10+
    - macOS : Sequoia 15.5 x64
