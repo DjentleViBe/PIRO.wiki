@@ -22,4 +22,4 @@ git clone https://github.com/DjentleViBe/PIRO.git
 |```Piro_devices_WIN.exe``` | Windows(x64)|
 |```Piro_devices_LIN```     | Linux (x64) |
 
-Device details are printed to the console.
+Device details are printed to the console. The Platform and Device numbers for the corresponding hardware are to be entered in the ```setup.ini``` file to ensure the simulation runs on the intended device.
