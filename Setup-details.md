@@ -32,7 +32,7 @@ Integer value to indicate various prebuilt equations to solve.
 ### [Device]
 This section sets the device used for the simulation. The id and platformid can be fetched running the following executables:
 
-Table: Executable files for different Operating Systems.
+*Table: Executable files for different Operating Systems*
 
 | program name              | Operating Sytem |
 | --- | --- |
@@ -104,7 +104,7 @@ This sections gives details on setting Boundary Conditions for the domain block.
 Formatting follows as explained under [IC](#[ic]) section
 
 * #### type
-Mode 0 : Dirichlet, Mode 1 : Neumann, Mode 2: Robin, Mode 3: Mixed, Mode 4: Cauchy
+Mode ```0``` : Dirichlet, Mode ```1``` : Neumann, Mode ```2```: Robin, Mode ```3```: Mixed, Mode ```4```: Cauchy
 Faces order : YZ, YZ + l, XZ + b, XZ, XY, XY + h.
 
 * #### property
@@ -114,7 +114,7 @@ Use Variable names from [Simulation section].
 set a constant value, use a .csv file from or .ini file from ```dependencies/assets/BC```. If the property is a vector, the values should be serialised. 
 
 ### [Schemes]
-Table: Spacial schemes
+*Table: Spacial schemes*
 
 | **Mode**                |**Scheme**                     |
 | --- | --- |
@@ -123,7 +123,7 @@ Table: Spacial schemes
 |```3```                  | 1st order central difference  |
 |```4```                  | Lax-Wendroff                  |
 
-Table: Temporal schemes
+*Table: Temporal schemes*
 
 | **Mode**                |**Scheme**                     |
 | --- | --- |
@@ -134,7 +134,7 @@ Table: Temporal schemes
 |```15```                 | RK2                           |
 |```16```                 | RK4                           |
 
-Table: Matrix Solver
+*Table: Matrix Solver*
 
 | **Mode**                |**Scheme**                     |
 | --- | --- |
@@ -182,6 +182,34 @@ Mode ```3``` - Errors
 
 Mode ```4``` - Trace
 
+## distribution.ini
+The scalars and vectors used in the simulation can be initialised with the following predefined functions.
+
+### [Gaussian]
+The probability density function of a Gaussian distribution is given by:
+$$
+f(x) = \frac{1}{\sqrt{2\pi\sigma^2}} \exp\left( -\frac{(x - \mu)^2}{2\sigma^2} \right)
+$$
+Since the block is in 3D, the ```x, y, z``` values for each parameter in from the equation should be seperated by white space.
+
+### [Vector]
+Sets the vector values of each grid.
+
+### [Coulomb]
+The coulomb potential is given by:
+$$
+V(r) = -\frac{Z \cdot e^2 \cdot 10^{15}}{4\pi \varepsilon_0 (r + 10^{-10})}
+$$
+Since the block is in 3D, the ```x, y, z``` values for ```center``` should be separated by whitespace.
 
 ## solver.ini
-## distribution.ini
+Solver parameters can be set in this file.
+### [JLI]
+Settings Jacobi like iteration solver
+* tolerence
+Exit criteria for the iterations
+* URF
+Under relaxation Factor for the next iteration update
+* max_iter
+Maximum number iterations to try.
+
