@@ -3,7 +3,7 @@ From the project root directory, execute the command
 ```bash
 ./bin/<program name>
 ```
-The device list is printed to ```./logs/devices.txt```. This can be used to set the correct parameters in ```setup.ini```
+The device list is printed to ```./logs/devices.txt```. This can be used to set the ``ìd`` and ```platformid``` inside ```setup.ini```
 
 ## Simulation program
 From the project root directory, execute the command:
