@@ -3,6 +3,11 @@ From the project root directory, execute the command
 ```bash
 ./bin/<program name>
 ```
+| program name              | Operating Sytem |
+| --- | --- |
+|```Piro_devices_MACOS```   | MacOS (x64) |
+|```Piro_devices_WIN.exe``` | Windows(x64)|
+|```Piro_devices_LIN```     | Linux (x64) |
 The device list is printed to the console. The corresponding platform number and device number are to be entered in the ```setup.ini``` where the simulation is intended to be run.
 
 ## Simulation program
