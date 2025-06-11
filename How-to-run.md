@@ -8,7 +8,8 @@ From the project root directory, execute the command
 |```Piro_devices_MACOS```   | MacOS (x64) |
 |```Piro_devices_WIN.exe``` | Windows(x64)|
 |```Piro_devices_LIN```     | Linux (x64) |
-The device list is printed to the console. The corresponding platform number and device number are to be entered in the ```setup.ini``` where the simulation is intended to be run.
+
+The device list is printed to the console. The corresponding platform number (```platformid```) and device number (```id```) are to be entered in the ```setup.ini``` where the simulation is intended to be run.
 
 ## Simulation program
 From the project root directory, execute the command:
