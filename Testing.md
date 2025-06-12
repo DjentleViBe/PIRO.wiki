@@ -24,7 +24,7 @@ Take a note of the device and platform number where the simulation is intended t
 ./maketest.sh -d <DEVICEID> -p <PLATFORMID>
 ``` 
 
-```DEVICEID``` and ```PLATFORMID``` are the numbers noted in Step 3.
+```DEVICEID``` and ```PLATFORMID``` are the numbers noted in Step 4.
 
 The logs for different Test cases are output to ```./logs/test_<casename>```.
 
