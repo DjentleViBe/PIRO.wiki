@@ -23,9 +23,9 @@
 
 * **Windows :**
 All commands should be executed using Git Bash.
- - Download and install the latest OpenCL runtime:
-    - Intel provides a separate OpenCL runtime and drivers for their CPUs and integrated GPUs. Install OpenCL runtimes based on hardware :     [Intel CPUs/Integrated GPUs](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
-    - NVIDIA and AMD drivers include OpenCL support as part of their driver packages. No additional installation is required.
+   - Download and install the latest OpenCL runtime:
+     - Intel provides a separate OpenCL runtime and drivers for their CPUs and integrated GPUs. Install OpenCL runtimes based on hardware :     [Intel CPUs/Integrated GPUs](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
+     - NVIDIA and AMD drivers include OpenCL support as part of their driver packages. No additional installation is required.
 * **macOS**
 OpenCL support is built into macOS by Apple; no separate installation is usually required. For the latest versions, verify via system updates or use third-party [tools](https://formulae.brew.sh/formula/clinfo) if needed.
 ### Visualisation Tool:
