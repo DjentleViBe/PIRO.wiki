@@ -1,6 +1,6 @@
 # Requirements
 ### Hardware
-* CPU or GPU with OpenCL support.
+* CPU or GPU with OpenCL (>= 1.2) support.
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
 ## Running
