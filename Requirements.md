@@ -22,7 +22,8 @@
     - *NVIDIA GPUs:* ```nvidia-utils``` and ```opencl-nvidia```
 
 * **Windows :**
-Download and install the latest OpenCL runtime:
+All commands should be executed using Git Bash.
+ - Download and install the latest OpenCL runtime:
     - Intel provides a separate OpenCL runtime and drivers for their CPUs and integrated GPUs. Install OpenCL runtimes based on hardware :     [Intel CPUs/Integrated GPUs](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
     - NVIDIA and AMD drivers include OpenCL support as part of their driver packages. No additional installation is required.
 * **macOS**
