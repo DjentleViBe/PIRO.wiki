@@ -12,7 +12,7 @@ All the steps are executed at once with the command ```./runall.sh -f <setup.ini
 This step involves setting up the simulation environment. It includes
 * Discretising the domain via the parameters provided in the ```setup.ini``` file.
 * Defining the boundary conditions in the ```setup.ini``` file.
-* Defining the initial conditions in the ```distribution.ini``` file.
+* Setting the initial conditions in the ```setup.ini``` based on the definitions from ```distribution.ini``` file.
 * Configuring solver parameters via ```solver.ini``` files.
 
 ## solving
