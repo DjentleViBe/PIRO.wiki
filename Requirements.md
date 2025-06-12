@@ -10,7 +10,7 @@
 * macOS 10.14+ (with OpenCL support)
 ### git
 * On Linux(Arch): ```sudo pacman -S git```
-* On Windows: [Git for Windows](https://git-scm.com/download/win)
+* On Windows: [Git for Windows](https://git-scm.com/download/win). All commands should be executed using Git Bash.
 * On macOS: Install via Homebrew: ```brew install git```
 ### OpenCL drivers
 - **Linux(Arch) :** Install the following packages based on hardware:
