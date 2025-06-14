@@ -33,4 +33,4 @@ Replace ```<filename>``` with the name of the ```.ini``` file you want to use.
 ```bash
 ./runall.sh -f setup.ini 0
 ```
-```.vth``` are output inside ```./bin/<casename>``` folder. 
+```.vth``` are output inside ```./bin/<casename>``` folder. Logs are output to ```./logs/setup.ini```
