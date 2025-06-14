@@ -4,33 +4,26 @@
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
 ## Running
+The following scripts are included to install the necessary dependencies for running the software.
 ### Operating System
-* Linux
-* Windows 10+
-* macOS 10.14+ (with OpenCL support)
-### git
-* On Linux(Arch): ```sudo pacman -S git```
-* On Windows: [Git for Windows](https://git-scm.com/download/win). All commands should be executed using Git Bash.
-* On macOS: Install via Homebrew: ```brew install git```
-### OpenCL drivers
-- **Linux(Arch) :** Install the following packages based on hardware:
+* **Linux** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/linux/Piro_requirements_run.tar.gz)
 
-    - *Intel CPUs/GPUs:* ```intel-opencl-intel-runtime```
+```
+tar -xzf file.tar.gz
+cd Piro_requirements_run
+chmod +x Piro_requirements_run.sh
+./Piro_requirements_run.sh
+```
+* **Windows 10+** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
+  - Extract the folder.
+  - Run Piro_requirements_run.bat
+* **macOS 10.14+** (with OpenCL support) : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/macos/Piro_requirements_run.pkg)
+  - Install ```Piro_requirements.pkg```
+  - Run ```Piro_requirements_run.command``` from the ```Àpplications``` folder
 
-    - *AMD GPUs:* ```opencl-mesa```
-
-    - *NVIDIA GPUs:* ```nvidia-utils``` and ```opencl-nvidia```
-
-* **Windows :**
-All commands should be executed using Git Bash.
-   - Download and install the latest OpenCL runtime:
-     - Intel provides a separate OpenCL runtime and drivers for their CPUs and integrated GPUs. Install OpenCL runtimes based on hardware :     [Intel CPUs/Integrated GPUs](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
-     - NVIDIA and AMD drivers include OpenCL support as part of their driver packages. No additional installation is required.
-* **macOS**
-OpenCL support is built into macOS by Apple; no separate installation is usually required. For the latest versions, verify via system updates or use third-party [tools](https://formulae.brew.sh/formula/clinfo) if needed.
+Note down the ```platformid``` and ```deviceid``` printed to the console
 ### Visualisation Tool:
 * [ParaView](https://www.paraview.org/) or any VTK-compatible viewer
-
 
 ***
 
