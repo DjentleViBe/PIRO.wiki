@@ -2,9 +2,9 @@ The following examples are given to demonstrate the use case of the software. Th
 
 | Casename              | filename |
 | --- | --- |
-|[Advection Equation](#advection-equation)   | AdvEqn.ini |
-|[Heat Equation](#heat-equation) | HeatEq.ini
-|[LU Decomposition](#lu-decomposition)     | LUDecomp.ini |
+|Advection Equation  | AdvEqn.ini |
+|Heat Equation] | HeatEq.ini
+|LU Decomposition]     | LUDecomp.ini |
 
 
 ## Quick installation:
