@@ -3,8 +3,8 @@ The following examples are given to demonstrate the use case of the software. Th
 | Casename              | filename |
 | --- | --- |
 |Advection Equation  | AdvEqn.ini |
-|Heat Equation] | HeatEq.ini
-|LU Decomposition]     | LUDecomp.ini |
+|Heat Equation | HeatEq.ini
+|LU Decomposition    | LUDecomp.ini |
 
 
 ## Quick installation:
