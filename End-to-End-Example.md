@@ -21,7 +21,7 @@ Platform 0 : NVIDIA CUDA
 Platform 1 : Intel(R) OpenCL HD Graphics
   Device 0 : Intel(R) HD Graphics 630, Intel(R) Corporation
 ```
-To use Intel GPU for example, ```id```= 0, ```platformid```= 1
+To use Intel GPU for example, ```id```= 0, ```platformid```= 1. *Numbers can change depending on your hardware*
 
 5. From the root directory of the repository, run:
 ```bash
