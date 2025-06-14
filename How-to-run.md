@@ -1,8 +1,8 @@
-Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled for Operating System and hardware.
+Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled for Operating System and hardware. 
 
-## Devices program
 Once the ```Piro_requirements_run``` scripts are executed, the platform number (```platformid```) and device number (```id```) printed to the console are to be entered in the ```setup.ini``` where the simulation is intended to be run.
 
+For Windows, all commands should be run using Git Bash.
 ## Simulation program
 1. Use one of the examples provided or setup your own configuration by editing the ```./dependencies/assets/setup.ini``` file directly.
 2. If using an example file, from the root directory of the repository, run:
