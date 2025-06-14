@@ -23,7 +23,7 @@ chmod +x Piro_requirements_run.sh
   - Install ```Piro_requirements.pkg```
   - Run ```Piro_requirements_run.command``` from the ```Àpplications``` folder
 
-Note down the ```platformid``` and ```deviceid``` printed to the console.
+Note down the ```platform``` and ```device``` numbers printed to the console where the simulation is intended to be run.
 
 *Table showing packages installed based on Operating System*
 
