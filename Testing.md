@@ -2,9 +2,14 @@ The test suite is designed to build the binaries and run the mock cases provided
 
 ## Test steps:
 1. Ensure both build and run [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) are fulfilled for hardware and Operating System. 
-2. Clone the repo ```git clone https://github.com/DjentleViBe/PIRO.git```
+2. Clone the repo 
+```
+git clone https://github.com/DjentleViBe/PIRO.git
+cd PIRO
+chmod +x ./maketest.sh
+```
 
-3. Ensure proper permissions by setting ```chmod +x ./maketest.sh```. From the repository root directory, run the command:
+3. Run the command:
 ```bash
 ./maketest.sh -d <DEVICEID> -p <PLATFORMID>
 ``` 
