@@ -1,4 +1,6 @@
-The test suite is designed to build the binaries and run the mock cases provided in the ```Test```folder. 
+The test suite is designed to build the binaries and run the mock cases provided in the ```Test```folder.
+
+*For Windows, all commands should be run using Git Bash* 
 
 ## Test steps:
 1. Ensure both build and run [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) are fulfilled for hardware and Operating System. 
