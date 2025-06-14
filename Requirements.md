@@ -15,13 +15,24 @@ chmod +x Piro_requirements_run.sh
 ./Piro_requirements_run.sh
 ```
 * **Windows 10+** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
+  
+    Ensure system is running the latest driver version for CPU / GPU. [Nvidia](https://www.nvidia.com/en-us/drivers/) [AMD](https://www.amd.com/en/support/download/drivers.html) [Intel](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
   - Extract the folder.
-  - Run Piro_requirements_run.bat
+  - Run Piro_requirements_run.bat by Right Click > Run as Administrator.
 * **macOS 10.14+** (with OpenCL support) : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/macos/Piro_requirements_run.pkg)
   - Install ```Piro_requirements.pkg```
   - Run ```Piro_requirements_run.command``` from the ```Àpplications``` folder
 
-Note down the ```platformid``` and ```deviceid``` printed to the console
+Note down the ```platformid``` and ```deviceid``` printed to the console.
+
+*Table showing packages installed based on Operating System*
+
+|Operating System | Packages|
+|-----|-----|
+|Linux|```opencl-nvidia git clinfo ocl-icd```|
+|Windows|```Cygwin make wget tar bash gcc-core gcc-g++ vim```|
+|MacOS|```xcode-select brew git```|
+
 ### Visualisation Tool:
 * [ParaView](https://www.paraview.org/) or any VTK-compatible viewer
 
