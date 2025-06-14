@@ -9,7 +9,7 @@ The following examples are given to demonstrate the use case of the software. Th
 
 ## Quick installation:
 
-1. Ensure that all [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) are fulfilled. 
+1. Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled. 
 2. Clone the repo ```git clone https://github.com/DjentleViBe/PIRO.git```
 3. Download the ```.zip``` from the latest [release](https://github.com/DjentleViBe/PIRO/releases/) for your Operating System. Extract the contents to the repository folder.
 4. The ```Examples``` folder in the repository directory provides ```.ini``` files for various cases. Replace the lines ```platform_id``` and ```id``` in these files based on output from Step 1.
