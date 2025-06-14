@@ -8,7 +8,7 @@ The following examples are given to demonstrate the use case of the software. Th
 
 
 ## Quick installation:
-
+*For Windows, all commands should be run using Git Bash*
 1. Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled. 
 2. Clone the repo ```git clone https://github.com/DjentleViBe/PIRO.git```
 3. Download the ```.zip``` from the latest [release](https://github.com/DjentleViBe/PIRO/releases/) for your Operating System. Extract the contents to the repository folder.
