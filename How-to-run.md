@@ -1,17 +1,7 @@
 Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled for Operating System and hardware.
 
 ## Devices program
-From the project root directory, execute the command
-```bash
-./bin/<program name>
-```
-| program name              | Operating Sytem |
-| --- | --- |
-|```Piro_devices_MACOS```   | MacOS (x64) |
-|```Piro_devices_WIN.exe``` | Windows(x64)|
-|```Piro_devices_LIN```     | Linux (x64) |
-
-The device list is printed to the console. The corresponding platform number (```platformid```) and device number (```id```) are to be entered in the ```setup.ini``` where the simulation is intended to be run.
+Once the ```Piro_requirements_run``` scripts are executed, the platform number (```platformid```) and device number (```id```) printed to the console are to be entered in the ```setup.ini``` where the simulation is intended to be run.
 
 ## Simulation program
 1. Use one of the examples provided or setup your own configuration by editing the ```./dependencies/assets/setup.ini``` file directly.
