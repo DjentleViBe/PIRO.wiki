@@ -21,9 +21,16 @@ chmod +x Piro_requirements_run.sh
   - Run Piro_requirements_run.bat by Right Click > Run as Administrator.
 * **macOS 10.14+** (with OpenCL support) : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/macos/Piro_requirements_run.pkg)
   - Install ```Piro_requirements.pkg```
-  - Run ```Piro_requirements_run.command``` from the ```Àpplications``` folder
+  - Run ```Piro_requirements_run.command``` from the ```Applications``` folder
 
-Note down the ```platform``` and ```device``` numbers printed to the console where the simulation is intended to be run.
+Example output:
+```
+Platform 0 : Apple
+  Device 0 : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz, Intel
+  Device 1 : Intel(R) UHD Graphics 630, Intel Inc.
+  Device 2 : AMD Radeon Pro 5300M Compute Engine, AMD
+```
+Note down the ```Platform``` and ```Device``` numbers where the simulation is intended to be run.
 
 *Table showing packages installed based on Operating System*
 
