@@ -6,13 +6,13 @@
 ## Running
 The following scripts are included to install the necessary dependencies for running the software.
 ### Operating System
-* **Linux** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/linux/Piro_requirements_run.tar.gz)
+* **Linux** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/linux/PIRO_requirements_run.tar.gz)
 
 ```
 tar -xzf file.tar.gz
 cd Piro_requirements_run
 chmod +x Piro_requirements_run.sh
-./Piro_requirements_run.sh
+sudo ./Piro_requirements_run.sh
 ```
 * **Windows 10+** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
   
