@@ -4,7 +4,8 @@
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
 ## Running
-The following scripts are included to install the necessary dependencies for running the software.
+The scripts below install the required dependencies for running the software.
+
 ### Operating System
 * **Linux** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/linux/Piro_requirements_run.tar.gz)
 
