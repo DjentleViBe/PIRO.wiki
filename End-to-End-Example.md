@@ -1,4 +1,5 @@
-The following examples are given to demonstrate the use case of the software. The respective ```.ini```files are located in the ```Èxamples```folder
+## Examples list
+The following examples are given to demonstrate the use case of the software. The respective ```.ini```files are located in the ```Examples```folder. 
 
 | Casename              | filename |
 | --- | --- |
@@ -6,6 +7,7 @@ The following examples are given to demonstrate the use case of the software. Th
 |Heat Equation | HeatEq.ini
 |LU Decomposition    | LUDecomp.ini |
 
+Parameters can be adjusted according to the [configuration](https://github.com/DjentleViBe/PIRO/wiki/Configuration) guidelines. The section below outlines the steps to run a sample case.
 
 ## Quick installation:
 *For Windows, all commands should be run using Git Bash*
