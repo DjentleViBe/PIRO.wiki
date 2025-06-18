@@ -11,7 +11,11 @@ cp ./Examples/<filename>.ini ./dependencies/assets/setup.ini
 ```
 Replace ```<filename>``` with the name of the ```.ini``` file you want to use.
 
-3. From the project root directory, execute the command:
+3. The kernel binaries included in the latest [release](https://github.com/DjentleViBe/PIRO/releases/) were compiled specifically for NVIDIA GPUs. If you're using different hardware, you'll need to regenerate them. To do so, run the following command from the project’s root directory:
+```bash
+./runall.sh -f <setup.ini> 1
+``` 
+4. From the project root directory, execute the command:
 ```bash
 ./runall.sh -f <setup.ini> 0
 ``` 
