@@ -13,7 +13,11 @@ Parameters can be adjusted according to the [configuration](https://github.com/D
 *For Windows, all commands should be run using Git Bash*
 1. Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled. 
 2. Clone the repo ```git clone https://github.com/DjentleViBe/PIRO.git```
-3. Download the ```.zip``` from the latest [release](https://github.com/DjentleViBe/PIRO/releases/) for your Operating System. Extract the contents to the repository folder. (```bin```folder should lie in the repository folder)
+3. Download the ```.zip``` from the latest [release](https://github.com/DjentleViBe/PIRO/releases/) for your Operating System. Extract the contents to the repository folder. (```bin```folder should lie in the repository folder). The kernel binaries included were compiled specifically for NVIDIA GPUs on Windows (v576.80) and Linux (v575.57.08-5) and AMD GPUs on MacOS. If you're using different hardware or driver version, it is best to regenerate them. To do so, run the following command from the project’s root directory:
+```bash
+./runall.sh -f <setup.ini> 1
+``` 
+
 4. The ```Examples``` folder in the repository directory provides ```.ini``` files for various cases. Replace the lines ```platform_id``` and ```id``` in these files based on ```Platform``` and ```Device``` numbers noted respectively from Step 1.
 
 Example output from step 1.
