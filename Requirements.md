@@ -7,7 +7,7 @@
 The scripts below install the required dependencies for running the software.
 
 ### Operating System
-* **Linux** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/linux/Piro_requirements_run.tar.gz)
+* **Linux** : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/linux/Piro_requirements_run.tar.gz)
 
 ```
 tar -xzf file.tar.gz
@@ -15,7 +15,7 @@ cd Piro_requirements_run
 chmod +x Piro_requirements_run.sh
 sudo ./Piro_requirements_run.sh
 ```
-* **Windows 10+** : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
+* **Windows 10+** : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
   
     Ensure system is running the latest driver version for CPU / GPU. [Nvidia](https://www.nvidia.com/en-us/drivers/) [AMD](https://www.amd.com/en/support/download/drivers.html) [Intel](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
   - Extract the folder.
