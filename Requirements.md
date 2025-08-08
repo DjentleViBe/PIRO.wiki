@@ -1,5 +1,10 @@
 # Requirements
 ### Hardware
+* **Architecture:** x86_64 (64-bit Intel or AMD CPU)
+  - Tested on:
+    - macOS (Intel)
+    - Windows 11 (Intel/AMD)
+    - Arch Linux (Intel/AMD)
 * CPU or GPU with OpenCL (>= 1.2) support.
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
