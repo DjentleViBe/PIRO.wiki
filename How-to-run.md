@@ -1,4 +1,4 @@
-Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled for Operating System and hardware. 
+Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for running are fulfilled for [OS and hardware](https://github.com/DjentleViBe/PIRO/wiki/Platforms). 
 
 Once the ```Piro_requirements_run``` scripts are executed, the platform number (```platformid```) and device number (```id```) printed to the console are to be entered in the ```setup.ini``` where the simulation is intended to be run.
 
