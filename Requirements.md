@@ -1,26 +1,25 @@
 # Requirements
-### Hardware
+## Hardware
 * CPU or GPU with OpenCL (>= 1.2). See [OpenCL hardware compatibility](https://opencl.gpuinfo.org/). 
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
 ## Running
 The scripts below install the required dependencies to run the software. Please see [Platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#binaries) for details on the provided binary files.
 If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions.
- 
-### Operating System
-* **Linux** : 
+
+### **Linux** 
 To ensure run requirements are fulfilled:
 ```
 chmod +x ./scripts/Piro_requirements_run.sh
 ./scripts/Piro_requirements_run.sh
 ```
 
-* **Windows 10+** : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
+### **Windows 10+** : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
   
 Ensure system is running the latest driver version for CPU / GPU. [Nvidia](https://www.nvidia.com/en-us/drivers/) [AMD](https://www.amd.com/en/support/download/drivers.html) [Intel](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
   - Extract the folder.
   - Run Piro_requirements_run.bat by Right Click > Run as Administrator.
-* **macOS 10.14+** (with OpenCL support) : [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/macos/Piro_requirements_run.pkg)
+### **macOS 10.14+** (with OpenCL support) : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/macos/Piro_requirements_run.pkg)
   - Install ```Piro_requirements.pkg```
   - Run ```Piro_requirements_run.command``` from the ```Applications``` folder
 
@@ -39,12 +38,16 @@ Note down the ```Platform``` and ```Device``` numbers where the simulation is in
 ***
 
 ## Building
-Please see [platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#building) for supported architecture.
+Please see [platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#building) for supported architecture and OS.
 The scripts below install the required dependencies for building the software.
 To ensure build dependencies are fulfilled:
+### Linux
 ```
 chmod +x ./scripts/Piro_requirements_build.sh
 ./scripts/Piro_requirements_build.sh
 ```
+### Windows
+
+### MacOS
 
 
