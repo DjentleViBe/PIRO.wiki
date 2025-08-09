@@ -1,6 +1,7 @@
 # Documentation
 
 - [Introduction](Home)
+- [Platforms](Platforms)
 - [Requirements](Requirements)
 - [Getting Started](Getting-Started)
 - [How it works](how-it-works) 
