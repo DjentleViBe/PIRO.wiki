@@ -4,8 +4,8 @@
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
 ## Running
-The scripts below install require dependencies for running the software. Please see [platforms]() for supported architecture.
-If your system uses a different architecture, kindly refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions.
+The scripts below install the required dependencies to run the software. Please see [Platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#binaries) for details on the provided binary files.
+If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions.
  
 ### Operating System
 * **Linux** : 
@@ -39,6 +39,7 @@ Note down the ```Platform``` and ```Device``` numbers where the simulation is in
 ***
 
 ## Building
+Please see [platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#building) for supported architecture.
 The scripts below install the required dependencies for building the software.
 To ensure build dependencies are fulfilled:
 ```
