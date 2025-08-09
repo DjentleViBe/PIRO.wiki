@@ -1,7 +1,8 @@
 # Requirements
+The provided binaries are currently built and supported only for the x86_64 architecture.
 ### Hardware
 * **Architecture:** x86_64 (64-bit Intel or AMD CPU)
-* CPU or GPU with OpenCL (>= 1.2) [support](https://opencl.gpuinfo.org). 
+* CPU or GPU with OpenCL (>= 1.2). See [OpenCL hardware compatibility](https://opencl.gpuinfo.org/). 
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
 ## Running
