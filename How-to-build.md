@@ -1,4 +1,4 @@
-Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements) for building are fulfilled for Operating System and hardware.
+Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements#building) for building are fulfilled for [OS and hardware](https://github.com/DjentleViBe/PIRO/wiki/Platforms#building). 
 
 ## Devices program
 Run the command ```./makeall.sh```. The executable file is created in the ```./bin``` folder.
