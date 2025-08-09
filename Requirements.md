@@ -8,10 +8,11 @@ The scripts below install the required dependencies to run the software. Please 
 If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions.
 
 ### **Linux** 
-To ensure run requirements are fulfilled:
 ```
 chmod +x ./scripts/Piro_requirements_run.sh
 ./scripts/Piro_requirements_run.sh
+chmod +x ./rundevice.sh
+./rundevice.sh
 ```
 
 ### **Windows 10+** : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
