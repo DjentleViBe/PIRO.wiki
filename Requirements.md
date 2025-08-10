@@ -7,6 +7,7 @@ The scripts below install the required dependencies to run the software. Please 
 If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions.
 
 ## **Linux** 
+Download the .zip file from the GitHub repository by clicking the green Code button and selecting ```Download ZIP```. Extract the contents, then navigate to the project root folder and run:
 ```
 chmod +x ./scripts/linux/Piro_requirements_run.sh
 ./scripts/linux/Piro_requirements_run.sh
