@@ -41,9 +41,16 @@ Note down the ```Platform``` and ```Device``` numbers where the simulation is in
 
 # Building
 Please see [platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#building) for supported architecture and OS.
-The scripts below install the required dependencies for building the software.
-To ensure build dependencies are fulfilled:
+If you have Git installed, you can clone the repository by running:
+
+```bash
+git clone https://github.com/DjentleViBe/PIRO
+```
+
+If Git is not installed, you can download the source code as a ZIP file by visiting https://github.com/DjentleViBe/PIRO, clicking the Code button, selecting Download ZIP, and then extracting the archive to your desired location.
+The scripts below install the required dependencies for building the software. To ensure build dependencies are fulfilled:
 ## Linux
+From the project root directory run:
 ```
 chmod +x ./scripts/linux/Piro_requirements_build.sh
 ./scripts/linux/Piro_requirements_build.sh
