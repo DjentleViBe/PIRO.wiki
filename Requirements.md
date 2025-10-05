@@ -2,6 +2,10 @@
 * CPU or GPU with OpenCL (>= 1.2). See [OpenCL hardware compatibility](https://opencl.gpuinfo.org/). 
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
+The binaries required for this project can be obtained in two ways:
+- Build from source: Follow the [build](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#building) instructions.
+- Download precompiled binaries: Follow the [run](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#running) instructions
+
 # Running
 The scripts below install the required dependencies to run the software. Please see [Platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#binaries) for details on the provided binary files.
 If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions.
