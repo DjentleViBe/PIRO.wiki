@@ -11,6 +11,8 @@ cd PIRO
 chmod +x ./maketest.sh
 ```
 
+```maketest.sh```_compiles the OpenCL kernels and simulation program, then executes a series of predefined tests._
+
 3. Run the command:
 ```bash
 ./maketest.sh -d <DEVICEID> -p <PLATFORMID>
