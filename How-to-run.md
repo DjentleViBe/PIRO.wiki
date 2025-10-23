@@ -15,9 +15,12 @@ Replace ```<filename>``` with the name of the ```.ini``` file you want to use.
 ```bash
 ./runall.sh -f <setup.ini> 1
 ``` 
+_The above command builds the OpenCL kernels._
+
 4. From the project root directory, execute the command:
 ```bash
 ./runall.sh -f <setup.ini> 0
 ``` 
+_The above command runs the simulation according to the parameters specified in_```setup.ini```.
 
 *If the setup file is renamed, the filename argument(```setup.ini```) in the run command needs to be updated accordingly. The log file output and the results folder name will then match the renamed setup file.*
