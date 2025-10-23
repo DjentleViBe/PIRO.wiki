@@ -18,6 +18,7 @@ chmod +x ./scripts/linux/Piro_requirements_run.sh
 chmod +x ./rundevice.sh
 ./rundevice.sh
 ```
+```Piro_requirements_run.sh``` _installs the necessary dependencies based on hardware and OS._ ```rundevice.sh``` _retrieves the list of available CPU and GPU devices and displays them in the console._
 
 ## **Windows** : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
   
@@ -59,6 +60,8 @@ From the project root directory run:
 chmod +x ./scripts/linux/Piro_requirements_build.sh
 ./scripts/linux/Piro_requirements_build.sh
 ```
+```Piro_requirements_build.sh```_installs the necessary dependencies for building the project._
+
 ## **Windows** : Download [Piro_requirements_build](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_build.zip)
   
 Ensure system is running the latest driver version for CPU / GPU. [Nvidia](https://www.nvidia.com/en-us/drivers/) [AMD](https://www.amd.com/en/support/download/drivers.html) [Intel](https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html)
