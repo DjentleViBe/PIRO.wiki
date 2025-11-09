@@ -3,6 +3,7 @@
 - [Introduction](Home)
 - [Platforms](Platforms)
 - [Requirements](Requirements)
+- [Dependencies](Dependencies)
 - [Getting Started](Getting-Started)
 - [How it works](how-it-works) 
 - [Configuration](.ini-file-details)
