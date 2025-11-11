@@ -7,8 +7,8 @@ The binaries required for this project can be obtained in two ways:
 - Download precompiled binaries: Follow the [run](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#running) instructions
 
 # Running
-The scripts below install the required dependencies to run the software. Please see [Platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#binaries) for details on the provided binary files.
-If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions.
+The scripts below automates the installation of required dependencies to run the software. Please see [Platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#binaries) for details on the provided binary files.
+If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions. For manual installation instructions refer to the [dependencies](https://github.com/DjentleViBe/PIRO/wiki/Dependencies/) section.
 
 ## **Linux** 
 Download the .zip file from the GitHub repository by clicking the green Code button and selecting ```Download ZIP```. Extract the contents, then navigate to the project root folder and run:
