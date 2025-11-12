@@ -1,5 +1,7 @@
-# Binaries
-The binary files provided have been built as specified in the table below.
+# Supported platforms and hardware
+This project supports the following systems and devices
+## Runtime Platform
+The binary files provided in the [releases](https://github.com/DjentleViBe/PIRO/releases) section have been built as specified in the table below.
 | Filename | Operating System | Name | Architecture | 
 |------------------|--------------|-------|-------|
 | PIRO_devices_LIN | **Linux**        | ArchLinux 2025.05.01  | x86_64       |
@@ -9,9 +11,9 @@ The binary files provided have been built as specified in the table below.
 | PIRO (MacOS.zip)| **macOS**        | Sequoia 15.5 | x86_64   | 
 | PIRO.exe | **Windows**      | Windows 11 | x86_64       |
 
-Support for additional platforms will be added in future releases.
+Support for additional platforms will be added in future releases. 
 
-# Building
+## Build Platform
 The following operating systems and their architectures are currently supported for building the project:
 | OS name | Type | Architecture | 
 |------------------|--------------|-------|
@@ -21,4 +23,6 @@ The following operating systems and their architectures are currently supported 
 | OpenSUSE | Linux | x86_64 | 
 | macOS | Sequoia 15.5 | x86_64 | 
 | Windows 11 | Windows | x86_64 |
+
+Refer to [build](https://github.com/DjentleViBe/PIRO/wiki/how-to-build) instructions for compiling the software from source.
 
