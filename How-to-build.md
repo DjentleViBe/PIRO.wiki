@@ -3,13 +3,21 @@ Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements
 _For Windows, `.sh` files should be run via Git Bash._
 
 ## Devices program
-Run the command ```./makedevice.sh```. The executable file is created in the ```scripts/<OS>``` folder.
+The Devices program is used to detect and list available computing devices (e.g., CPUs, GPUs, or accelerators) that can be used by the simulation. To build it:
+
+Run the command ```./makedevice.sh```. 
+
+The executable file will be generated in the ```scripts/<OS>/``` folder.
 
 ## Simulation program
-Run the command ```./makeall.sh```. The executable file is created in the ```./bin``` folder.
+The Simulation program runs the main application. To build it:
+
+Run the command ```./makeall.sh```. 
+
+The executable file will be generated in the ```./bin``` folder.
 
 ## Kernel program
-To compile just the kernels:
+To compile just the OpenCL kernels:
 1. Run the command ```./makeall.sh```.
 2. Then run:
 ```bash
