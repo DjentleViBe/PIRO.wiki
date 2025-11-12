@@ -1,4 +1,4 @@
-Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements#building) for building are fulfilled for [OS and hardware](https://github.com/DjentleViBe/PIRO/wiki/Platforms#building). 
+Ensure that [requirements](https://github.com/DjentleViBe/PIRO/wiki/Requirements#build-requirements) for building are fulfilled for [OS and hardware](https://github.com/DjentleViBe/PIRO/wiki/Platforms#build-platform). For information on manually installing required packages, refer to the [dependencies](https://github.com/DjentleViBe/PIRO/wiki/Dependencies) section.
 
 _For Windows, `.sh` files should be run via Git Bash._
 
