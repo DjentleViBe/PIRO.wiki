@@ -11,7 +11,8 @@ The binary files provided in the [releases](https://github.com/DjentleViBe/PIRO/
 | PIRO (MacOS.zip)| **macOS**        | Sequoia 15.5 | x86_64   | 
 | PIRO.exe | **Windows**      | Windows 11 | x86_64       |
 
-Support for additional platforms will be added in future releases. 
+Support for additional platforms will be added in future releases. Refer to [run](https://github.com/DjentleViBe/PIRO/wiki/how-to-run) instructions for running the software from provided precompiled binaries.
+
 
 ## Build Platform
 The following operating systems and their architectures are currently supported for building the project:
