@@ -7,7 +7,7 @@ The following examples are given to demonstrate the use case of the software. Th
 |Heat Equation | HeatEq.ini
 |LU Decomposition    | LUDecomp.ini |
 
-Parameters can be adjusted according to the [configuration](https://github.com/DjentleViBe/PIRO/wiki/Configuration) guidelines. The section below outlines the steps to run a sample case.
+Parameters can be adjusted according to the [configuration](https://github.com/DjentleViBe/PIRO/wiki/Configuration) guidelines. The software can be compiled from source or installed using precompiled binaries. For instructions on compiling the software from source, refer to the [building](https://github.com/DjentleViBe/PIRO/wiki/how-to-build) instructions. The section below outlines the steps to install the software and run a sample case.
 
 ## Quick installation:
 *For Windows, all commands should be run using Git Bash*
