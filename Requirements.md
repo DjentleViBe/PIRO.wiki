@@ -13,12 +13,14 @@ If your system uses a different architecture, please refer to the [Building](htt
 ## **Linux** 
 Download the .zip file from the GitHub repository by clicking the green Code button and selecting ```Download ZIP```. Extract the contents, then navigate to the project root folder and run:
 ```
-chmod +x ./scripts/linux/Piro_requirements_run.sh
-./scripts/linux/Piro_requirements_run.sh
+chmod +x ./scripts/linux/Piro_requirements_run_rootless.sh
+./scripts/linux/Piro_requirements_run_rootess.sh
 chmod +x ./rundevice.sh
 ./rundevice.sh
 ```
-```Piro_requirements_run.sh``` _installs the necessary dependencies based on hardware and OS._ ```rundevice.sh``` _retrieves the list of available CPU and GPU devices and displays them in the console._
+```Piro_requirements_run_rootless.sh``` is used to install the necessary dependencies for the detected hardware and operating system without requiring root privileges.
+If a privileged installation is desired, ```Piro_requirements_rootful.sh``` is provided for that purpose.
+The ```rundevice.sh``` script is used to retrieve and display the list of available CPU and GPU devices in the console.
 
 ## **Windows** : Download [Piro_requirements_run](https://djentlevibe.github.io/PIRO/scripts/windows/Piro_requirements_run.zip)
   
