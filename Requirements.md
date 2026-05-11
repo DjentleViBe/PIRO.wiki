@@ -3,8 +3,8 @@
 * Memory: At least 4 GB RAM recommended (depends on problem size).
 
 The binaries required for this project can be obtained in two ways:
-- Build from source: Follow the [build](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#building) instructions.
-- Download precompiled binaries: Follow the [run](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#running) instructions
+- Build from source: Follow the [build](https://github.com/DjentleViBe/PIRO/wiki/how-to-build) instructions.
+- Download precompiled binaries: Follow the [run](https://github.com/DjentleViBe/PIRO/wiki/how-to-run) instructions
 
 # Runtime Requirements
 The scripts below automates the installation of required dependencies to run the software. Please see [Platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#binaries) for details on the provided binary files.
