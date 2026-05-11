@@ -8,7 +8,7 @@ The binaries required for this project can be obtained in two ways:
 
 # Runtime Requirements
 The scripts below automates the installation of required dependencies to run the software. Please see [Platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#binaries) for details on the provided binary files.
-If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#Building) instructions. For manual installation instructions refer to the [dependencies](https://github.com/DjentleViBe/PIRO/wiki/Dependencies/) section.
+If your system uses a different architecture, please refer to the [Building](https://github.com/DjentleViBe/PIRO/wiki/how-to-build) instructions. For manual installation instructions refer to the [dependencies](https://github.com/DjentleViBe/PIRO/wiki/Dependencies/) section.
 
 ## **Linux** 
 Download the .zip file from the GitHub repository by clicking the green Code button and selecting ```Download ZIP```. Extract the contents, then navigate to the project root folder and run:
@@ -46,7 +46,7 @@ Note down the ```Platform``` and ```Device``` numbers where the simulation is in
 
 ***
 
-**Upon successful completion of the steps above, proceed to the [Run](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#running) section**
+**Upon successful completion of the steps above, proceed to the [Run](https://github.com/DjentleViBe/PIRO/wiki/how-to-run) section**
 
 # Build requirements
 Please see [platforms](https://github.com/DjentleViBe/PIRO/wiki/Platforms#building) for supported architecture and OS.
@@ -80,4 +80,4 @@ macOS does not require any additional build tools for compiling the software. Ru
 
 Note : _ARM-based Macs are not supported by OpenCL_
 
-**Upon successful completion of the steps above, proceed to the [Build](https://github.com/DjentleViBe/PIRO/wiki/Requirements/_edit#building) section**
+**Upon successful completion of the steps above, proceed to the [Build](https://github.com/DjentleViBe/PIRO/wiki/how-to-build) section**
